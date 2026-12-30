@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.70"
 name = "packaging-hygiene-lint"
-version = "0.1.1"
+version = "0.1.2"
 build = false
 exclude = [
     "logs",
@@ -25,7 +25,6 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "Static packaging-hygiene lint for crates.io-bound Rust crates: README freshness, metadata fields, repository ownership, shipped target/, image refs, examples backing, dangling workspace. Zero external dependencies, std only, forbid(unsafe_code)."
-repository = "https://github.com/SuperInstance/packaging-hygiene-lint"
 homepage = "https://crates.io/crates/packaging-hygiene-lint"
 documentation = "https://docs.rs/packaging-hygiene-lint"
 readme = "README.md"
@@ -41,6 +40,7 @@ categories = [
     "development-tools::cargo-plugins",
 ]
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/packaging-hygiene-lint"
 
 [lib]
 name = "packaging_hygiene_lint"

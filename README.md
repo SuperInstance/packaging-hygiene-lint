@@ -9,13 +9,13 @@ hygiene checklist.
 [dependencies]        # nothing. std only. #![forbid(unsafe_code)].
 ```
 
-## Demand statement (honest)
+## Purpose
 
-**Published 0.1.0 on crates.io.** As of publication there are **no known
-external consumers**. It exists to (a) reproduce the documented
-packaging-hygiene defects of three SuperInstance crates and (b) make those
-checks repeatable as a deterministic test suite. If you are reading this, you
-are almost certainly the person who built it or the planner reviewing it.
+Deterministic, zero-dependency packaging-hygiene checks for crates being prepared for
+crates.io: README freshness, metadata fields (`documentation`, `repository`, `homepage`),
+repository ownership, accidentally shipped `target/` trees, unbacked examples, and dangling
+workspace members. Each check emits a stable JSON verdict, so the same input always produces
+the same report — suitable for CI gates and regression tests of release process itself.
 
 ## What it checks
 
