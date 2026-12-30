@@ -5,6 +5,11 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-30
+
+### Changed
+- Metadata only: add `repository` (GitHub) and `homepage` (crates.io) links; no code changes.
+
 ## [0.1.0] - 2026-12-29
 
 Initial release. A zero-dependency, std-only static packaging-hygiene lint for
